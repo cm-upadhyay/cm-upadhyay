@@ -4,7 +4,7 @@
 
 ----
 
-I am an AI/ML Engineer and Data Scientist with 5+ years of industry experience and a Master's degree in AI & ML from IIT Madras (2026). I focus on turning cutting-edge GenAI capabilities into reliable, real-world products.
+I am an AI/ML Engineer and Data Scientist with 5+ years of industry experience and a Master's degree in AI & ML from IIT Madras (2027). I focus on turning cutting-edge GenAI capabilities into reliable, real-world products.
 
 I specialize in architecting end-to-end, production-ready AI applications. I build across the full ML lifecycle - from robust data pipelines and scalable infrastructure to Agentic Workflows, RAG, LLM Fine-Tuning, AI Evaluation, Guardrails, and LLMOps.
 
